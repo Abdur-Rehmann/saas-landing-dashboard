@@ -2,8 +2,6 @@
 
 A complete portfolio-ready **SaaS landing page + customer dashboard** built with **Next.js 14, TypeScript, React, and Tailwind CSS**.
 
-This project is designed for Upwork/client proposals where you need to show a clean startup landing page, pricing page, authentication screens, and a real dashboard experience in one project.
-
 ## Features
 
 - Modern SaaS homepage with hero, feature cards, metrics, testimonials, FAQ, and CTA sections
